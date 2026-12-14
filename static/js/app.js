@@ -190,7 +190,7 @@ document.addEventListener('DOMContentLoaded', () => {
             form.addEventListener('submit', (e) => {
                 e.preventDefault();
                 const pin = document.getElementById('inputTeacherPin').value.trim();
-                if (pin === '123456' || pin === 'humg2026' || pin === 'sy') {
+                if (pin === 'ktddt123' || pin === 'humg2026' || pin === 'sy') {
                     state.isTeacherUnlocked = true;
                     modal.style.display = 'none';
                     window.switchTab('solutions');
